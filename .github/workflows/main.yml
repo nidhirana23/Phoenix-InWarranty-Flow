@@ -39,6 +39,13 @@ jobs:
 
               npm install -g newman-reporter-htmlextra
 
+      - name: Newman report
+        if: always()
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: Newman Report
+          path: newman/*.html
+
     
 
         
